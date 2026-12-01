@@ -1,6 +1,6 @@
 # Receivables Intelligence
 
-*App Studio · Build. Show. Share. · Episode V03 · Software release candidate 1.0.0*
+*App Studio · Build. Show. Share. · Episode V03 · Software release 1.0.0*
 
 An ageing report can explain how much money customers owe. It cannot, on its own, tell a finance team where to intervene or how much cash its collection plan might release.
 
@@ -35,7 +35,7 @@ The original illustrative aggregate recovery of €343,000 assumed all overdue b
 
 ## Run on Windows
 
-Python 3.11 is the intended operator environment; the development tests used Python 3.13. The compiled frontend is included, so Node and the TypeScript compiler are not needed to run it. In the repository directory:
+Python 3.11.9 was used for operator acceptance; the development tests used Python 3.13. The compiled frontend is included, so Node and the TypeScript compiler are not needed to run it. In the repository directory:
 
 ```powershell
 python -m venv .venv
@@ -66,4 +66,4 @@ Build TypeScript with `tsc -p tsconfig.json` when changing UI source. Browser te
 
 Single reporting date, EUR only, simplified history, 2,000 records maximum, no ERP integration, no credit scoring, no prediction, no payment posting, no automated correspondence and no multi-user workflow. Score is an explainable prioritisation heuristic, not payment probability. Manual ranking is an override only. Recovery overrides are allocated to oldest eligible invoices first and replace, not supplement, the cohort scenario for that customer. Data imports require the provided schema, including already-applied cash/credits as of reporting date. Do not supply live or confidential data for review or publication.
 
-AI-assisted development supported implementation and documentation. Deterministic code performs the financial calculations. Operator acceptance was confirmed on 1 December 2026. Original source and associated software documentation are owner-authorised under the [MIT licence](LICENSE), copyright (c) 2026 Alexander Naudé. Third-party components retain their own licences. Finished promotional videos and soundtrack are not part of this source distribution and have separate distribution conditions. This candidate remains held pending release authorisation. Software version 1.0.0 is independent of the historical API version 0.1.0.
+AI-assisted development supported implementation and documentation. Deterministic code performs the financial calculations. Operator acceptance was confirmed and the application formally accepted and frozen on 1 December 2026. Original source and associated software documentation are owner-authorised under the [MIT licence](LICENSE), copyright (c) 2026 Alexander Naudé. Third-party components retain their own licences. Finished promotional videos and soundtrack are not part of this source distribution and have separate distribution conditions. Public source release was authorised on 1 December 2026, subject to final publication checks. Software version 1.0.0 is independent of the historical API version 0.1.0.
