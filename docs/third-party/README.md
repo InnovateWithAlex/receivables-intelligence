@@ -1,0 +1,3 @@
+# Third-party notices
+
+Windows: 25 selected distributions, 29 notice files copied from the previously verified shared environment, owner confirmed unchanged. Linux: 25 observed distributions, 29 collected notice files, including optional Pillow. See INVENTORY.json. These are observed environment snapshots, not a complete transitive lock or guarantee of future resolutions. No third-party packages or binaries bundled. Retain upstream notices and conditions; certifi material is MPL-2.0, not relicensed under MIT. Compiler, browser, FFmpeg and system font software installed separately. Reassess if bundling any runtime.

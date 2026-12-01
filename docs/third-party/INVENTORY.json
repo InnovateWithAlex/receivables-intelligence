@@ -1,0 +1,336 @@
+{
+  "windows": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "licence_metadata": "MPL-2.0"
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "licence_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "licence_metadata": "License :: OSI Approved :: BSD License"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.128.2",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.6",
+      "licence_metadata": "MIT AND PSF-2.0"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "licence_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "licence_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "licence_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "licence_metadata": "Apache-2.0 OR BSD-2-Clause"
+    },
+    {
+      "name": "playwright",
+      "version": "1.57.0",
+      "licence_metadata": "Apache-2.0"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "pyee",
+      "version": "13.0.1",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "licence_metadata": "BSD-2-Clause"
+    },
+    {
+      "name": "pytest",
+      "version": "9.0.2",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "starlette",
+      "version": "0.50.0",
+      "licence_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "licence_metadata": "MIT"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "licence_metadata": "PSF-2.0"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.48.0",
+      "licence_metadata": "BSD-3-Clause"
+    }
+  ],
+  "linux": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.4",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/annotated-doc/LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/annotated-types/LICENSE"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.13.0",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/anyio/LICENSE"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.5.20",
+      "licence_metadata": "MPL-2.0",
+      "notices": [
+        "docs/third-party/linux/certifi/LICENSE"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.1.8",
+      "licence_metadata": "Development Status :: 5 - Production/Stable; Intended Audience :: Developers; License :: OSI Approved :: BSD License; Operating System :: OS Independent; Programming Language :: Python; Typing :: Typed",
+      "notices": [
+        "docs/third-party/linux/click/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.128.2",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/fastapi/LICENSE"
+      ]
+    },
+    {
+      "name": "greenlet",
+      "version": "3.5.1",
+      "licence_metadata": "MIT AND PSF-2.0",
+      "notices": [
+        "docs/third-party/linux/greenlet/LICENSE",
+        "docs/third-party/linux/greenlet/LICENSE.PSF"
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/h11/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "licence_metadata": "BSD-3-Clause",
+      "notices": [
+        "docs/third-party/linux/httpcore/LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.28.1",
+      "licence_metadata": "BSD-3-Clause",
+      "notices": [
+        "docs/third-party/linux/httpx/LICENSE.md"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.17",
+      "licence_metadata": "BSD-3-Clause",
+      "notices": [
+        "docs/third-party/linux/idna/LICENSE.md"
+      ]
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/iniconfig/LICENSE"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "25.0",
+      "licence_metadata": "Development Status :: 5 - Production/Stable; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; License :: OSI Approved :: BSD License; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: Implementation :: CPython; Programming Language :: Python :: Implementation :: PyPy; Typing :: Typed",
+      "notices": [
+        "docs/third-party/linux/packaging/LICENSE",
+        "docs/third-party/linux/packaging/LICENSE.APACHE",
+        "docs/third-party/linux/packaging/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "12.3.0",
+      "licence_metadata": "MIT-CMU",
+      "notices": [
+        "docs/third-party/linux/pillow/LICENSE"
+      ]
+    },
+    {
+      "name": "playwright",
+      "version": "1.57.0",
+      "licence_metadata": "Apache-2.0",
+      "notices": [
+        "docs/third-party/linux/playwright/LICENSE"
+      ]
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/pluggy/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.5",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/pydantic/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.46.5",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/pydantic-core/LICENSE"
+      ]
+    },
+    {
+      "name": "pyee",
+      "version": "13.0.1",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/pyee/LICENSE"
+      ]
+    },
+    {
+      "name": "pygments",
+      "version": "2.20.0",
+      "licence_metadata": "BSD-2-Clause",
+      "notices": [
+        "docs/third-party/linux/pygments/AUTHORS",
+        "docs/third-party/linux/pygments/LICENSE"
+      ]
+    },
+    {
+      "name": "pytest",
+      "version": "9.0.2",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/pytest/LICENSE"
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "0.50.0",
+      "licence_metadata": "BSD-3-Clause",
+      "notices": [
+        "docs/third-party/linux/starlette/LICENSE.md"
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "licence_metadata": "PSF-2.0",
+      "notices": [
+        "docs/third-party/linux/typing-extensions/LICENSE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.4",
+      "licence_metadata": "MIT",
+      "notices": [
+        "docs/third-party/linux/typing-inspection/LICENSE"
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.48.0",
+      "licence_metadata": "BSD-3-Clause",
+      "notices": [
+        "docs/third-party/linux/uvicorn/LICENSE.md"
+      ]
+    }
+  ],
+  "scope": "Observed selected application/test/media distributions; not lockfile or comprehensive third-party audit. Dependencies installed separately."
+}

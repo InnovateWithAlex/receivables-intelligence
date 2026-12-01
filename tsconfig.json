@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","lib":["ES2022","DOM"],"strict":true,"outDir":"app/static","skipLibCheck":true},"include":["frontend/*.ts"]}

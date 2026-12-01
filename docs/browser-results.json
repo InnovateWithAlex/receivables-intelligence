@@ -1,0 +1,26 @@
+{
+  "mode": "in-process ASGI bridge",
+  "checks": [
+    "baseline 330250",
+    "baseline overdue",
+    "missing history displayed",
+    "manual priority",
+    "override reflected",
+    "restore suggested action",
+    "100% capped at 760k",
+    "zero sales N/A",
+    "reset",
+    "changed synthetic imported",
+    "invalid import previous valid state",
+    "worklist download initiated (bridge)",
+    "light mode",
+    "studio",
+    "fullscreen control present (actual fullscreen pending Windows)",
+    "mobile no document overflow",
+    "no page errors",
+    "no external requests"
+  ],
+  "passed": 18,
+  "page_errors": [],
+  "external_requests": []
+}
